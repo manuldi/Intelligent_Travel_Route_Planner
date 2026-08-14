@@ -31,10 +31,10 @@ travel preferences:
 
 ## Project Structure
 
-app.py
-requirements.txt
-README.md
-Indian-Cities-Distance.csv
+- app.py
+- requirements.txt
+- README.md
+- Indian-Cities-Distance.csv
 
 ## How to Run
 
